@@ -2,37 +2,74 @@
   text-align: center;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
 .App-header {
   background-color: #282c34;
+  padding: 20px;
+  color: white;
   min-height: 100vh;
   display: flex;
   flex-direction: column;
   align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
 }
 
-.App-link {
+.toggle-btn {
+  background-color: #61dafb;
+  border: none;
+  padding: 12px 24px;
+  font-size: 16px;
+  font-weight: bold;
+  border-radius: 8px;
+  cursor: pointer;
+  margin: 20px 0;
+  transition: background-color 0.3s;
+}
+
+.toggle-btn:hover {
+  background-color: #21a0c4;
+}
+
+.time-display {
+  background-color: #444;
+  padding: 10px 20px;
+  border-radius: 6px;
+  margin: 15px 0;
+  font-family: monospace;
+  font-size: 18px;
+}
+
+.profile-card {
+  background-color: white;
+  color: #333;
+  padding: 30px;
+  border-radius: 12px;
+  margin: 20px 0;
+  max-width: 400px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.profile-img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid #61dafb;
+  margin-bottom: 15px;
+}
+
+.profile-card h2 {
+  margin: 10px 0;
+  color: #282c34;
+}
+
+.profession {
   color: #61dafb;
+  font-weight: bold;
+  font-size: 18px;
+  margin: 10px 0;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.bio {
+  line-height: 1.6;
+  text-align: left;
+  margin-top: 15px;
 }
